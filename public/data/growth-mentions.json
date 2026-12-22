@@ -1,0 +1,675 @@
+{
+  "checkedAt": "2026-12-22",
+  "contentPages": [
+    [
+      "Incredible · AI that does tasks on your computer",
+      "인크레디블 홈 · 내 컴퓨터에서 일을 해내는 AI",
+      "https://www.incredible.one/"
+    ],
+    [
+      "Pricing",
+      "요금제",
+      "https://www.incredible.one/pricing"
+    ],
+    [
+      "Use cases — What can Incredible do?",
+      "유스케이스 · 인크레디블은 무엇을 할 수 있나",
+      "https://www.incredible.one/usecases"
+    ],
+    [
+      "Compare Incredible with other AI agents",
+      "인크레디블 vs 다른 AI 에이전트 비교",
+      "https://www.incredible.one/compare"
+    ],
+    [
+      "Guides: Inbox & calendar agent",
+      "가이드: 받은편지함·캘린더 에이전트",
+      "https://www.incredible.one/guides/inbox-and-calendar-agent"
+    ],
+    [
+      "About — Building the future with Vibe Computing",
+      "소개 · 바이브 컴퓨팅의 미래를 만든다",
+      "https://www.incredible.one/about"
+    ],
+    [
+      "Careers — Head of Growth",
+      "채용 · Head of Growth",
+      "https://www.incredible.one/careers/head-of-growth"
+    ],
+    [
+      "Vibe computing",
+      "바이브 컴퓨팅",
+      "https://www.incredible.one/vibe-computing"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Claude (Anthropic)",
+      "price": "Free $0; Pro $20/mo ($17/mo billed annually); Max $100–$200/mo; Team $25/seat monthly",
+      "free": [
+        "Claude Cowork and Claude in Chrome take on cloud/desktop agent work from Anthropic; Incredible compares itself to Cowork, Duet, Chrome extension and Claude directly.",
+        "앤트로픽의 클로드가 Cowork·클로드 인 크롬으로 에이전트 작업을 밀고 있는 최상위 경쟁자. 인크레디블이 비교 페이지에서 Claude·Cowork·Duet·Chrome 확장을 전면에 세운다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://claude.com/pricing",
+      "note": [
+        "Claude Cowork and Claude in Chrome take on cloud/desktop agent work from Anthropic; Incredible compares itself to Cowork, Duet, Chrome extension and Claude directly.",
+        "앤트로픽의 클로드가 Cowork·클로드 인 크롬으로 에이전트 작업을 밀고 있는 최상위 경쟁자. 인크레디블이 비교 페이지에서 Claude·Cowork·Duet·Chrome 확장을 전면에 세운다."
+      ]
+    },
+    {
+      "name": "ChatGPT (OpenAI)",
+      "price": "Free ₩0; Go ₩13,000/mo; Plus ₩29,000/mo (KRW shown on pricing page)",
+      "free": [
+        "ChatGPT has its own agent/Dots and desktop Codex access; Incredible pitches \"ChatGPT gives you the answer, Incredible gets it done\".",
+        "챗GPT가 자체 에이전트(Dots)·데스크톱 Codex로 같은 자리를 노린다. 인크레디블은 \"챗GPT는 답을 주고, 인크레디블은 일을 끝낸다\"로 정면 비교한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://chatgpt.com/pricing",
+      "note": [
+        "ChatGPT has its own agent/Dots and desktop Codex access; Incredible pitches \"ChatGPT gives you the answer, Incredible gets it done\".",
+        "챗GPT가 자체 에이전트(Dots)·데스크톱 Codex로 같은 자리를 노린다. 인크레디블은 \"챗GPT는 답을 주고, 인크레디블은 일을 끝낸다\"로 정면 비교한다."
+      ]
+    },
+    {
+      "name": "Gemini (Google)",
+      "price": "—",
+      "free": [
+        "Gemini sits inside Google Workspace apps and the desktop; Incredible positions itself as the agent that works in any app on Mac and Windows.",
+        "제미나이가 구글 워크스페이스 앱과 데스크톱에 붙어 있다. 인크레디블은 \"맥·윈도우의 아무 앱에서나 일하는 에이전트\"로 차별화한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://gemini.google.com/",
+      "note": [
+        "Gemini sits inside Google Workspace apps and the desktop; Incredible positions itself as the agent that works in any app on Mac and Windows.",
+        "제미나이가 구글 워크스페이스 앱과 데스크톱에 붙어 있다. 인크레디블은 \"맥·윈도우의 아무 앱에서나 일하는 에이전트\"로 차별화한다."
+      ]
+    },
+    {
+      "name": "Perplexity (Comet)",
+      "price": "—",
+      "free": [
+        "Comet is Perplexity's free AI browser whose assistant acts on web pages; Incredible counters with whole-computer scope.",
+        "퍼플렉시티의 코멧은 웹페이지 안에서만 움직이는 AI 브라우저. 인크레디블은 \"컴퓨터 전체 범위\"로 맞받는다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.perplexity.ai/pro",
+      "note": [
+        "Comet is Perplexity's free AI browser whose assistant acts on web pages; Incredible counters with whole-computer scope.",
+        "퍼플렉시티의 코멧은 웹페이지 안에서만 움직이는 AI 브라우저. 인크레디블은 \"컴퓨터 전체 범위\"로 맞받는다."
+      ]
+    },
+    {
+      "name": "Manus",
+      "price": "—",
+      "free": [
+        "Cloud-based general agent that researches and builds; Incredible says it runs on your own machine rather than a cloud VM.",
+        "클라우드 VM에서 리서치·빌드를 하는 범용 에이전트. 인크레디블은 \"내 컴퓨터에서 직접 돌린다\"로 차별화한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://manus.im/pricing",
+      "note": [
+        "Cloud-based general agent that researches and builds; Incredible says it runs on your own machine rather than a cloud VM.",
+        "클라우드 VM에서 리서치·빌드를 하는 범용 에이전트. 인크레디블은 \"내 컴퓨터에서 직접 돌린다\"로 차별화한다."
+      ]
+    },
+    {
+      "name": "Genspark",
+      "price": "—",
+      "free": [
+        "Agent workspace that produces decks, sheets and docs on cloud computers; compared head-on on Incredible's compare page.",
+        "클라우드에서 덱·시트·문서를 만드는 에이전트 워크스페이스. 인크레디블 비교 페이지에 정면으로 올라 있다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://genspark.ai/",
+      "note": [
+        "Agent workspace that produces decks, sheets and docs on cloud computers; compared head-on on Incredible's compare page.",
+        "클라우드에서 덱·시트·문서를 만드는 에이전트 워크스페이스. 인크레디블 비교 페이지에 정면으로 올라 있다."
+      ]
+    },
+    {
+      "name": "Zapier",
+      "price": "Free $0; Professional from $19.99/mo billed annually (750 tasks); Team from $69/mo billed annually (2,000 tasks)",
+      "free": [
+        "Cloud automation that links 10,000+ apps with Zaps; the \"brittle automation\" bucket Incredible argues against.",
+        "10,000개 이상 앱을 잇는 클라우드 자동화. 인크레디블이 \"잘 깨지는 자동화\"라며 반대편에 놓는 부류."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://zapier.com/pricing",
+      "note": [
+        "Cloud automation that links 10,000+ apps with Zaps; the \"brittle automation\" bucket Incredible argues against.",
+        "10,000개 이상 앱을 잇는 클라우드 자동화. 인크레디블이 \"잘 깨지는 자동화\"라며 반대편에 놓는 부류."
+      ]
+    },
+    {
+      "name": "n8n",
+      "price": "Starter €20/mo billed annually (save 17%); free trial, no credit card",
+      "free": [
+        "Workflow builder with 500+ integrations on cloud or self-hosted; same workflow-automation alternative category.",
+        "500여 통합을 붙여 워크플로를 짜는 툴(클라우드·셀프호스팅). 같은 자동화 대안군."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://n8n.io/pricing/",
+      "note": [
+        "Workflow builder with 500+ integrations on cloud or self-hosted; same workflow-automation alternative category.",
+        "500여 통합을 붙여 워크플로를 짜는 툴(클라우드·셀프호스팅). 같은 자동화 대안군."
+      ]
+    },
+    {
+      "name": "Microsoft Power Automate",
+      "price": "Premium $15/user/month paid yearly; Process $150/bot/month; Hosted Process $215/bot/month",
+      "free": [
+        "Microsoft's flow and Windows robotic-process-automation stack; listed on Incredible's compare page.",
+        "마이크로소프트의 플로우·윈도우 RPA 스택. 인크레디블 비교 페이지에 올라 있다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing",
+      "note": [
+        "Microsoft's flow and Windows robotic-process-automation stack; listed on Incredible's compare page.",
+        "마이크로소프트의 플로우·윈도우 RPA 스택. 인크레디블 비교 페이지에 올라 있다."
+      ]
+    },
+    {
+      "name": "Airtop",
+      "price": "Free $0 (1,000 credits); Starter $29/mo; Professional $189/mo; Enterprise $558/mo",
+      "free": [
+        "Browser/computer agent API for developers with credit-based pricing; direct AI browser-agent rival at the low end.",
+        "크레딧 기반의 개발자용 브라우저·컴퓨터 에이전트 API. 저가 구간의 직접 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.airtop.ai/pricing",
+      "note": [
+        "Browser/computer agent API for developers with credit-based pricing; direct AI browser-agent rival at the low end.",
+        "크레딧 기반의 개발자용 브라우저·컴퓨터 에이전트 API. 저가 구간의 직접 경쟁자."
+      ]
+    },
+    {
+      "name": "MultiOn (AGI, Inc.)",
+      "price": "—",
+      "free": [
+        "Now branded AGI, Inc., \"private action AI for phones and devices\" (AGI-0 claims 100% on AndroidWorld); adjacent device-agent player.",
+        "지금은 AGI, Inc.로 리브랜딩한 폰·기기용 \"프라이빗 액션 AI\"(AGI-0가 AndroidWorld 100% 주장). 인접한 기기 에이전트 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.multion.ai/",
+      "note": [
+        "Now branded AGI, Inc., \"private action AI for phones and devices\" (AGI-0 claims 100% on AndroidWorld); adjacent device-agent player.",
+        "지금은 AGI, Inc.로 리브랜딩한 폰·기기용 \"프라이빗 액션 AI\"(AGI-0가 AndroidWorld 100% 주장). 인접한 기기 에이전트 경쟁자."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Show HN: An Agentic AI assistant with 200 app connectors",
+        "Show HN: An Agentic AI assistant with 200 app connectors"
+      ],
+      "url": "https://news.ycombinator.com/item?id=45201125",
+      "note": [
+        "The company's own Show HN launch (5 points, 4 comments); a commenter from the team claims it beats Claude Sonnet 4 and GPT-5 on unmodified TAU-bench, and the founder describes a 13-person team in Sweden.",
+        "회사가 직접 올린 Show HN 글(5점, 댓글 4개). 팀원이라는 댓글 작성자는 수정하지 않은 TAU-bench에서 Claude Sonnet 4와 GPT-5를 앞선다고 주장하고, 창업자는 스웨덴의 13인 팀이라고 소개."
+      ]
+    },
+    {
+      "title": [
+        "Incredible — Fast Voice AI that sees your screen and runs your agents (Product Hunt)",
+        "Incredible — Fast Voice AI that sees your screen and runs your agents (Product Hunt)"
+      ],
+      "url": "https://www.producthunt.com/products/incredible",
+      "note": [
+        "Product Hunt profile with 4 launches, 5.0 from 2 reviews and 2K followers; ranked #1 of the day and #2 of the week on December 10, 2025.",
+        "런칭 4회, 후기 2개에 5.0점, 팔로워 2천 명의 Product Hunt 프로필. 2025년 12월 10일 하루 1위·주간 2위에 올랐다고 표시됨."
+      ]
+    },
+    {
+      "title": [
+        "Incredible Small 1.0 by Incredible — Product Hunt launch",
+        "Incredible Small 1.0 by Incredible — Product Hunt launch"
+      ],
+      "url": "https://www.producthunt.com/products/incredible?launch=incredible-small-1-0-by-incredible",
+      "note": [
+        "Earlier launch of \"Incredible Small 1.0\" (agentic models), ranked #3 of the day on September 10, 2025.",
+        "에이전틱 모델 \"Incredible Small 1.0\"의 이전 런칭으로, 2025년 9월 10일 하루 3위에 올랐음."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/incredible-linkedin/",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/useincredible",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube — @use_incredible_ai",
+      "url": "https://www.youtube.com/@use_incredible_ai",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/products/incredible",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/EQeF7CECAd",
+      "kind": [
+        "Official community",
+        "공식 커뮤니티"
+      ]
+    },
+    {
+      "name": "Slack community",
+      "url": "https://join.slack.com/t/incredible-slack/shared_invite/zt-2zry145f5-SYXpORORK~GeXfej6iXqYg",
+      "kind": [
+        "Official community",
+        "공식 커뮤니티"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Remove the card step from the trial start",
+        "체험 시작에서 카드 입력 단계 빼기"
+      ],
+      "body": [
+        "The hero says download for free, but the pricing FAQ says the trial starts in the app after you add a card there. Card entry sits between download and the first session, where a curious visitor can still leave.",
+        "첫 화면은 무료 다운로드라고 말하지만, 가격 안내 FAQ는 앱에서 카드를 넣어야 체험이 시작된다고 합니다. 다운로드와 첫 세션 사이에 카드 입력이 끼어 있어 호기심만 있던 방문자가 여기서 떠날 수 있습니다."
+      ],
+      "hypothesis": [
+        "A download-first trial that asks for a card on day 5 will convert more landing visitors into trial users than the card-first path without hurting paid conversion.",
+        "카드 대신 5일차에 카드를 요청하는 다운로드 우선 체험이, 카드 우선 경로보다 랜딩 방문자를 체험 사용자로 더 많이 바꾸고 유료 전환은 해치지 않을 것입니다."
+      ],
+      "test": [
+        "A: current card-first trial in the app. B: download first, card on day 5. Randomize new visitors 50/50 for 21 days or 300 trial starts.",
+        "A: 현재 앱 내 카드 우선 체험. B: 다운로드 우선, 5일차 카드 요청. 신규 방문자 50/50 무작위, 21일 또는 체험 시작 300건까지."
+      ],
+      "kpi": [
+        "Trial starts per landing visit",
+        "랜딩 방문당 체험 시작 수"
+      ],
+      "guardrail": [
+        "Trial to paid conversion, refunds and billing support contacts",
+        "체험→유료 전환율, 환불, 결제 관련 문의"
+      ],
+      "evidence": {
+        "audit": [
+          "trial-card-first"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "onboarding"
+        ],
+        "pages": [
+          1,
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Send each high-intent task to its own page",
+        "의도 높은 작업마다 전용 랜딩 보내기"
+      ],
+      "body": [
+        "The homepage opens with one category line and then lists eight different ready-made agents, from inbox to invoices to applicant screening. A visitor arriving for one job has to find themselves in a long list.",
+        "홈페이지는 카테고리 문장 하나로 시작한 뒤 받은편지함부터 송장, 지원자 검토까지 서로 다른 에이전트 여덟 개를 나열합니다. 한 가지 일을 찾아온 방문자는 긴 목록에서 자기 상황을 직접 찾아야 합니다."
+      ],
+      "hypothesis": [
+        "A landing page that names one task and shows it finishing will beat the general homepage on download click rate for search visitors.",
+        "작업 하나를 이름으로 걸고 끝까지 끝내는 모습을 보여주는 랜딩이, 검색 유입에서 일반 홈페이지보다 다운로드 클릭률이 높을 것입니다."
+      ],
+      "test": [
+        "A: general homepage. B: task landing page for the top two search tasks. Split search traffic 50/50 for 21 days.",
+        "A: 일반 홈페이지. B: 검색 수요 상위 작업 2개용 랜딩. 검색 유입 50/50 분할, 21일."
+      ],
+      "kpi": [
+        "Download click rate and signup rate by landing",
+        "랜딩별 다운로드 클릭률, 가입률"
+      ],
+      "guardrail": [
+        "Bounce rate, support contacts, brand-search volume",
+        "이탈률, 지원 문의, 브랜드 검색량"
+      ],
+      "evidence": {
+        "audit": [
+          "hero-message-breadth"
+        ],
+        "reviewTopics": [
+          "value"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Put the working demo on comparison pages",
+        "비교 페이지에 작동 데모 넣기"
+      ],
+      "body": [
+        "The comparison pages against ChatGPT, Claude, Grok Bot and Meta Muse argue in text with a same-request example. Nothing on the page shows the agent actually clicking through a real app.",
+        "ChatGPT, Claude, Grok Bot, Meta Muse와의 비교 페이지는 같은 요청 예시를 글로 설명합니다. 에이전트가 실제 앱을 클릭하며 일하는 모습은 페이지 어디에도 보이지 않습니다."
+      ],
+      "hypothesis": [
+        "A 30-second screen recording above the fold on comparison pages will raise download click rate because it proves the difference the copy claims.",
+        "비교 페이지 첫 화면에 30초 화면 녹화를 넣으면, 문구가 주장하는 차이를 눈으로 보여주기 때문에 다운로드 클릭률이 오를 것입니다."
+      ],
+      "test": [
+        "A: current text comparison. B: same page with a 30-second demo video. Split page traffic 50/50 for 14 days.",
+        "A: 현재 텍스트 비교. B: 같은 페이지에 30초 데모 영상 추가. 페이지 유입 50/50 분할, 14일."
+      ],
+      "kpi": [
+        "Download click rate on comparison pages",
+        "비교 페이지 다운로드 클릭률"
+      ],
+      "guardrail": [
+        "Page load time and scroll depth",
+        "페이지 로딩 시간, 스크롤 도달률"
+      ],
+      "evidence": {
+        "audit": [
+          "compare-pages-static"
+        ],
+        "reviewTopics": [
+          "value"
+        ],
+        "pages": [
+          3
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Win the task queries, not the category word",
+        "카테고리 단어가 아니라 작업 검색어를 잡기"
+      ],
+      "body": [
+        "Vibe computing is a coined category term, and autocomplete for it returns unrelated suggestions. Demand that exists today is typed as a task: computer use agent, an AI agent that uses your computer, an AI voice assistant for PC.",
+        "바이브 컴퓨팅은 회사가 만든 카테고리 용어이고, 자동완성은 이 단어에 무관한 검색어만 돌려줍니다. 지금 실제로 존재하는 수요는 작업 문장으로 검색됩니다. 컴퓨터 유즈 에이전트, 내 컴퓨터를 쓰는 AI 에이전트, PC용 AI 음성 비서 같은 식입니다."
+      ],
+      "hypothesis": [
+        "Answer-first pages for concrete task queries will earn more impressions and assistant citations in 28 days than more category-term pages.",
+        "구체적인 작업 검색어에 답하는 페이지가 카테고리 용어 페이지보다 28일 안에 더 많은 노출과 AI 비서 인용을 얻을 것입니다."
+      ],
+      "test": [
+        "Publish five answer-first task pages and compare their 28-day impressions and clicks with five existing category pages as control.",
+        "답변 우선 작업 페이지 다섯 개를 발행하고, 기존 카테고리 페이지 다섯 개를 대조군으로 28일간 노출과 클릭을 비교합니다."
+      ],
+      "kpi": [
+        "Impressions and clicks per answer page, visits from AI assistants",
+        "답변 페이지당 노출·클릭, AI 비서 유입"
+      ],
+      "guardrail": [
+        "Bounce rate and wrong-intent signups",
+        "이탈률, 의도가 다른 가입"
+      ],
+      "evidence": {
+        "audit": [
+          "category-term-thin-demand"
+        ],
+        "reviewTopics": [
+          "value"
+        ],
+        "pages": [
+          0,
+          4
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Surface the creator program on the homepage",
+        "홈페이지에 크리에이터 프로그램 노출"
+      ],
+      "body": [
+        "Creators are paid for views and up to 55% commission with weekly payouts, and affiliates earn 30% for 12 months, but the program links sit in the footer and company menu where a happy user never looks.",
+        "크리에이터는 조회수 수익과 최대 55% 커미션, 매주 정산을 받고 제휴는 12개월간 30%를 받지만, 프로그램 링크는 만족한 사용자가 거의 보지 않는 푸터와 회사 메뉴에만 있습니다."
+      ],
+      "hypothesis": [
+        "A creator proof block on the homepage and download page will increase creator applications and referred signups.",
+        "홈페이지와 다운로드 페이지에 크리에이터 사례 블록을 넣으면 크리에이터 지원과 추천 가입이 늘 것입니다."
+      ],
+      "test": [
+        "A: current navigation only. B: creator block with team demo videos on homepage and download page. 21 days, compare applications and referred signups.",
+        "A: 현재 내비게이션만. B: 홈페이지·다운로드 페이지에 팀 데모 영상이 있는 크리에이터 블록. 21일간 지원 수와 추천 가입 비교."
+      ],
+      "kpi": [
+        "Creator applications per week, referred signups",
+        "주간 크리에이터 지원 수, 추천 가입 수"
+      ],
+      "guardrail": [
+        "Quality of approved creators and refund rate on referred plans",
+        "승인 크리에이터 품질, 추천 플랜 환불율"
+      ],
+      "evidence": {
+        "audit": [
+          "creator-program-buried"
+        ],
+        "reviewTopics": [
+          "trust"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Bring the invite link to the finish line",
+        "초대 링크를 작업 완료 지점으로"
+      ],
+      "body": [
+        "Referrals give both sides a free month and can earn up to 12 free months, but the invite link only lives on the sidebar card inside the app, far from the moment a task just succeeded.",
+        "추천은 양쪽에 한 달 무료를 주고 최대 12개월까지 받을 수 있지만, 초대 링크는 앱 안 사이드바 카드에만 있어 작업이 막 성공한 순간과 멉니다."
+      ],
+      "hypothesis": [
+        "Showing the invite link right after a successful task will raise shares and referred signups per active user.",
+        "작업이 성공한 직후 초대 링크를 보여주면 활성 사용자당 공유와 추천 가입이 늘 것입니다."
+      ],
+      "test": [
+        "A: sidebar only. B: invite prompt on the task-complete screen. Roll out to 50% of active trial and paid users for 21 days.",
+        "A: 사이드바만. B: 작업 완료 화면에 초대 안내. 활성 체험·유료 사용자 50%에 21일간 적용."
+      ],
+      "kpi": [
+        "Referral link shares per active user, referred signups",
+        "활성 사용자당 추천 링크 공유, 추천 가입"
+      ],
+      "guardrail": [
+        "Trial cancellation rate and support contacts",
+        "체험 취소율, 지원 문의"
+      ],
+      "evidence": {
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "incredible\\s*\\.?one|incredible\\s+ai\\b|useincredible|norditech"
+    },
+    {
+      "id": "category",
+      "name": [
+        "Computer-use agents",
+        "컴퓨터 유즈 에이전트"
+      ],
+      "color": "#3175e8",
+      "match": "computer\\s*use|computer-use|desktop agent|computer agent|gui agent|ai agent for (?:mac|pc|windows)|ai agent that (?:uses|controls) (?:your|my) computer|ai voice assistant for (?:pc|computer)"
+    },
+    {
+      "id": "alternatives",
+      "name": [
+        "Alternatives and comparisons",
+        "대안·비교"
+      ],
+      "color": "#7b72ca",
+      "match": "alternative|vs\\.?\\s|versus|compared?|competitor|better than|instead of|chatgpt|claude|grok|meta muse"
+    },
+    {
+      "id": "tasks",
+      "name": [
+        "Tasks and how-to",
+        "작업·사용법"
+      ],
+      "color": "#d0944e",
+      "match": "how (?:to|do)|automate|inbox|invoice|calendar|spreadsheet|weekly report|meeting|lead research|workflow|use case|agent for|guide|tutorial"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing and trial",
+        "가격·체험"
+      ],
+      "color": "#b45309",
+      "match": "price|pricing|cost|how much|plan|free trial|trial|free download|refund|cancel|billing"
+    },
+    {
+      "id": "reviews",
+      "name": [
+        "Reviews and trust",
+        "리뷰·신뢰"
+      ],
+      "color": "#a0aaba",
+      "match": "review|reviews|reddit|safe|legit|scam|trust|worth it|complaint"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other queries",
+        "기타 검색"
+      ],
+      "color": "#b7c0cd",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "category",
+    "alternatives",
+    "tasks",
+    "pricing",
+    "reviews",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

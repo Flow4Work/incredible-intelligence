@@ -1,0 +1,106 @@
+{
+  "collectedAt": "2026-12-22",
+  "period": "2026-11",
+  "source": "https://mrrtrack.com/saas/incredible.one",
+  "crosscheck": "https://www.similarweb.com/website/incredible.one/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 29121,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 25795,
+      "mom": -11.4
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      39.1
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      33.6
+    ],
+    [
+      "Social",
+      "소셜 미디어",
+      10.7
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      10.3
+    ],
+    [
+      "Email",
+      "이메일",
+      1.9
+    ],
+    [
+      "Paid referrals",
+      "유료 추천",
+      0
+    ],
+    [
+      "Not detailed",
+      "미분류",
+      4.4
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      31.9
+    ],
+    [
+      "India",
+      "인도",
+      16.1
+    ],
+    [
+      "Australia",
+      "호주",
+      8.8
+    ],
+    [
+      "France",
+      "프랑스",
+      7.6
+    ],
+    [
+      "Brazil",
+      "브라질",
+      6.9
+    ],
+    [
+      "Others",
+      "기타",
+      28.7
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 20,
+    "pagesPerVisit": 1.7,
+    "bounceRate": 51.87
+  },
+  "funnelSource": "https://www.incredible.one/careers/head-of-growth",
+  "terms": "https://www.incredible.one/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/incredible.one/overview/"
+  },
+  "targets": {
+    "visits": 50000,
+    "bounceRate": 35,
+    "referralAI": 8
+  },
+  "baselineVisits": 25795
+}

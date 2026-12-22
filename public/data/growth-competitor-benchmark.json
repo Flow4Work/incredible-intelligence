@@ -1,0 +1,139 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Incredible",
+      "domain": "incredible.one",
+      "visits": 25795,
+      "mom": -11.4,
+      "search": 39.1,
+      "direct": 33.6,
+      "source": "https://mrrtrack.com/saas/incredible.one",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "domain": "claude.com",
+      "visits": 154430000,
+      "mom": 9.96,
+      "search": 32.9,
+      "direct": 29.6,
+      "source": "https://vaneform.com/e/claude-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Claude Cowork and Claude in Chrome take on cloud/desktop agent work from Anthropic; Incredible compares itself to Cowork, Duet, Chrome extension and Claude directly."
+    },
+    {
+      "name": "ChatGPT (OpenAI)",
+      "domain": "chatgpt.com",
+      "visits": 5890000000,
+      "mom": -2.57,
+      "search": 15.6,
+      "direct": 73.5,
+      "source": "https://vaneform.com/e/chatgpt-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "ChatGPT has its own agent/Dots and desktop Codex access; Incredible pitches \"ChatGPT gives you the answer, Incredible gets it done\"."
+    },
+    {
+      "name": "Gemini (Google)",
+      "domain": "gemini.google.com",
+      "visits": 2510000000,
+      "mom": -4.97,
+      "search": 18,
+      "direct": 61.4,
+      "source": "https://vaneform.com/e/gemini-google-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Gemini sits inside Google Workspace apps and the desktop; Incredible positions itself as the agent that works in any app on Mac and Windows."
+    },
+    {
+      "name": "Perplexity (Comet)",
+      "domain": "perplexity.ai",
+      "visits": 79870000,
+      "mom": -9.56,
+      "search": 17.2,
+      "direct": 71.9,
+      "source": "https://vaneform.com/e/perplexity-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Comet is Perplexity's free AI browser whose assistant acts on web pages; Incredible counters with whole-computer scope."
+    },
+    {
+      "name": "Manus",
+      "domain": "manus.im",
+      "visits": 16990000,
+      "mom": -11.48,
+      "search": 21,
+      "direct": 54.3,
+      "source": "https://vaneform.com/e/manus-im",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Cloud-based general agent that researches and builds; Incredible says it runs on your own machine rather than a cloud VM."
+    },
+    {
+      "name": "Genspark",
+      "domain": "genspark.ai",
+      "visits": 9640000,
+      "mom": -5.66,
+      "search": 13.3,
+      "direct": 71.3,
+      "source": "https://vaneform.com/e/genspark-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Agent workspace that produces decks, sheets and docs on cloud computers; compared head-on on Incredible's compare page."
+    },
+    {
+      "name": "Zapier",
+      "domain": "zapier.com",
+      "visits": 4860000,
+      "mom": -4.15,
+      "search": 32.4,
+      "direct": 44,
+      "source": "https://vaneform.com/e/zapier-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Cloud automation that links 10,000+ apps with Zaps; the \"brittle automation\" bucket Incredible argues against."
+    },
+    {
+      "name": "n8n",
+      "domain": "n8n.io",
+      "visits": 4360000,
+      "mom": -3.63,
+      "search": 38.7,
+      "direct": 33.8,
+      "source": "https://vaneform.com/e/n8n-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Workflow builder with 500+ integrations on cloud or self-hosted; same workflow-automation alternative category."
+    },
+    {
+      "name": "Microsoft Power Automate",
+      "domain": "microsoft.com",
+      "visits": 1090000000,
+      "mom": -5.9,
+      "search": 26.2,
+      "direct": 36,
+      "source": "https://vaneform.com/e/microsoft-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Microsoft's flow and Windows robotic-process-automation stack; listed on Incredible's compare page."
+    },
+    {
+      "name": "Airtop",
+      "domain": "airtop.ai",
+      "visits": 9730,
+      "mom": -42.35,
+      "search": 31,
+      "direct": 40.2,
+      "source": "https://vaneform.com/e/airtop-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Browser/computer agent API for developers with credit-based pricing; direct AI browser-agent rival at the low end."
+    }
+  ]
+}

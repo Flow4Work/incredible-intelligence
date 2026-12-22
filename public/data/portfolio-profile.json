@@ -1,0 +1,21 @@
+{
+  "brand": "Incredible",
+  "domain": "incredible.one",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Head of Growth",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-22T12:44:05.184Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

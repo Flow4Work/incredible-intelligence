@@ -1,0 +1,294 @@
+{
+  "checkedAt": "2026-12-22",
+  "ratings": [
+    {
+      "companyId": "incredible",
+      "company": "Incredible",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/incredible.one",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "incredible",
+      "company": "Incredible",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/products/incredible/reviews",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "incredible",
+      "company": "Incredible",
+      "platform": "Chrome Web Store",
+      "rating": 5,
+      "reviewCount": 8,
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "incredible",
+      "company": "Incredible",
+      "platform": "Product Hunt",
+      "rating": 5,
+      "reviewCount": 2,
+      "url": "https://www.producthunt.com/products/incredible/reviews",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "incredible",
+      "company": "Incredible",
+      "platform": "Uneed",
+      "rating": 5,
+      "reviewCount": 4,
+      "url": "https://www.uneed.best/tool/incredible",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "incredible",
+      "company": "Incredible",
+      "platform": "SaaSHub",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://www.saashub.com/incredible-ai",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "incredible",
+      "company": "Incredible",
+      "platform": "Krain (early.krain.ai)",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://early.krain.ai/app/39859",
+      "collectedAt": "2026-12-22"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "cws-danielle-20261012",
+      "topic": "value",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Really awesome ... seamless integration and proactive task management and execution.",
+        "정말 훌륭해요 ... 매끄러운 통합과 알아서 챙겨 실행하는 작업 관리"
+      ],
+      "summary": [
+        "A 5-star review calling the extension awesome for its seamless integration and proactive task management and execution.",
+        "확장 프로그램의 매끄러운 통합과 알아서 챙겨 실행하는 작업 관리가 훌륭하다고 평가한 5점 후기."
+      ]
+    },
+    {
+      "id": "cws-peter-20260915",
+      "topic": "value",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Excellent.. makes me become more and more effective",
+        "훌륭해요.. 점점 더 효율적으로 일하게 됩니다"
+      ],
+      "summary": [
+        "Short 5-star review saying the tool makes the reviewer more and more effective.",
+        "이 도구 덕분에 점점 더 효율적으로 일하게 된다는 짧은 5점 후기."
+      ]
+    },
+    {
+      "id": "cws-fredric-20260829",
+      "topic": "value",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Really smooth experience! Simple, fast, and genuinely helpful",
+        "정말 매끄러운 경험! 단순하고 빠르며 정말 도움이 됩니다"
+      ],
+      "summary": [
+        "Describes the experience as smooth, simple, fast and genuinely helpful.",
+        "경험이 매끄럽고 단순하며 빠르고 정말 도움이 된다고 평가한 5점 후기."
+      ]
+    },
+    {
+      "id": "cws-abhinav-20260825",
+      "topic": "other",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Really capable agent extension",
+        "정말 유능한 에이전트 확장 프로그램"
+      ],
+      "summary": [
+        "One-line 5-star review calling it a really capable agent extension.",
+        "정말 유능한 에이전트 확장 프로그램이라는 한 줄짜리 5점 후기."
+      ]
+    },
+    {
+      "id": "cws-yesith-20260825",
+      "topic": "value",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Excellent if you are working on Browser use workflows!",
+        "브라우저 사용(browser use) 워크플로로 일한다면 최고입니다!"
+      ],
+      "summary": [
+        "Says the extension is excellent for people whose work involves browser-use workflows.",
+        "브라우저를 직접 조작하는 업무 흐름으로 일하는 사람에게 최고라는 5점 후기."
+      ]
+    },
+    {
+      "id": "cws-david-20260825",
+      "topic": "other",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Works really well, thank you!",
+        "정말 잘 작동합니다, 감사합니다!"
+      ],
+      "summary": [
+        "Brief 5-star review saying it works really well; reviewer name matches co-founder David Bacelj (not disclosed on the listing).",
+        "정말 잘 작동한다는 짧은 5점 후기. 작성자 이름이 공동창업자 David Bacelj와 같지만 페이지에는 소속이 표시되지 않음."
+      ]
+    },
+    {
+      "id": "cws-adam-20260729",
+      "topic": "other",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Amazing!",
+        "놀랍습니다!"
+      ],
+      "summary": [
+        "Two-word 5-star review: \"Amazing!\"",
+        "\"놀랍습니다!\" 두 단어짜리 5점 후기."
+      ]
+    },
+    {
+      "id": "cws-nikola-20260729",
+      "topic": "other",
+      "url": "https://chromewebstore.google.com/detail/incredible/ajhinphcdjpohilkmooikgbgcipmkopi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Amazing!",
+        "놀랍습니다!"
+      ],
+      "summary": [
+        "Two-word 5-star review: \"Amazing!\"; reviewer name matches the company contact listed on Trustpilot (not disclosed on the listing).",
+        "\"놀랍습니다!\" 두 단어짜리 5점 후기. 작성자 이름이 Trustpilot에 등록된 회사 연락처와 같지만 페이지에는 소속이 표시되지 않음."
+      ]
+    },
+    {
+      "id": "uneed-robbiwh-20261001",
+      "topic": "value",
+      "url": "https://www.uneed.best/tool/incredible",
+      "rating": 5,
+      "titleI18n": [
+        "Incredible has completely changed how I interact with my computer.",
+        "Incredible은 제가 컴퓨터와 일하는 방식을 완전히 바꿔 놓았습니다."
+      ],
+      "summary": [
+        "Says you can just say what you want done and watch it happen instead of jumping between tabs, and that going back feels slow.",
+        "탭을 오가며 직접 하던 일을 말로 시키고 지켜보면 끝이라며, 예전 방식으로 돌아가면 느리게 느껴진다는 후기."
+      ]
+    },
+    {
+      "id": "uneed-valegs-20261001",
+      "topic": "value",
+      "url": "https://www.uneed.best/tool/incredible",
+      "rating": 5,
+      "titleI18n": [
+        "Super useful for everyday work.",
+        "매일 하는 업무에 정말 유용합니다."
+      ],
+      "summary": [
+        "Likes telling it what is needed and having it click, type and act across different apps, saving repetitive work in a way that feels natural.",
+        "필요한 일을 말하면 여러 앱에서 클릭·입력까지 처리해 반복 업무를 줄여주고 사용감도 자연스럽다고 평가."
+      ]
+    },
+    {
+      "id": "uneed-nikola-1ffc-20261001",
+      "topic": "other",
+      "url": "https://www.uneed.best/tool/incredible",
+      "rating": 5,
+      "titleI18n": [
+        "I'm part of the team building Incredible.",
+        "저는 Incredible을 만드는 팀의 일원입니다."
+      ],
+      "summary": [
+        "Self-disclosed team member describes the LinkedIn lead-research-to-spreadsheet example and asks users to try it on one boring weekly task.",
+        "본인이 팀원이라고 밝힌 작성자가 LinkedIn 리드 조사→스프레드시트 예시를 들며, 지루한 주간 업무 하나에 써보라고 권하는 후기."
+      ]
+    },
+    {
+      "id": "uneed-emil-7486-20261001",
+      "topic": "other",
+      "url": "https://www.uneed.best/tool/incredible",
+      "rating": 5,
+      "titleI18n": [
+        "I'm part of the team behind Incredible, so I'm biased",
+        "저는 Incredible을 만드는 팀의 일원이라 편향돼 있습니다"
+      ],
+      "summary": [
+        "Self-disclosed team member says the appeal is turning a spoken request into a finished spreadsheet or document, and asks for feedback.",
+        "팀원임을 밝힌 작성자가 말로 한 요청이 스프레드시트나 문서로 완성되는 점이 가장 좋다며 피드백을 요청."
+      ]
+    },
+    {
+      "id": "saashub-aqsekbbzcwcq",
+      "topic": "reliability",
+      "url": "https://www.saashub.com/incredible-ai-reviews/review-aqsekbbzcwcq",
+      "rating": 5,
+      "titleI18n": [
+        "The voice assistant that actually does the work",
+        "실제로 일을 해내는 음성 비서"
+      ],
+      "summary": [
+        "The founder (self-identified) reviews his own product: daily use on a Mac, fast Swedish-English transcription and local-first data, with cons that the AI models need an internet connection and it sometimes misses sounds.",
+        "창업자임을 밝히고 쓴 후기. Mac에서 매일 사용하며 스웨덴어·영어 전환 전사가 빠르고 데이터가 로컬에 남는다고 하고, AI 모델에 인터넷 연결이 필요하고 가끔 소리를 놓친다고 단점을 적음."
+      ]
+    },
+    {
+      "id": "krain-user-20261218",
+      "topic": "other",
+      "url": "https://early.krain.ai/app/39859",
+      "rating": 5,
+      "titleI18n": [
+        "Good UX",
+        "UX가 좋습니다"
+      ],
+      "summary": [
+        "Reviewer ran overnight autonomous tasks on a spare machine, found results consistent, and said navigation makes sense after a minute or two.",
+        "여분 기기에 설치해 밤새 자율 작업을 돌려봤는데 결과가 일관적이었고, 화면 구성도 1~2분이면 이해된다고 평가."
+      ]
+    },
+    {
+      "id": "ph-tima-fofana",
+      "topic": "value",
+      "url": "https://www.producthunt.com/products/incredible/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "This was a true game changer for me.",
+        "저에게는 진짜 판을 바꾼 도구였습니다."
+      ],
+      "summary": [
+        "Describes going from testing one email to grocery shopping, autofilling her CRM, tweaking a pitch deck, scheduling calls and generating a doc; asks for locking it to one of several screens and resizing.",
+        "메일 한 통 시도해보던 데서 장보기, CRM 자동 입력, 피치덱 수정, 통화 예약, 문서 생성까지 하게 됐다고 설명. 여러 모니터 중 한 화면에 고정하고 크기 조절할 수 있으면 좋겠다고 요청."
+      ]
+    },
+    {
+      "id": "ph-dmytro-ponomarov",
+      "topic": "value",
+      "url": "https://www.producthunt.com/products/incredible/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Genuinely useful.",
+        "정말 유용합니다."
+      ],
+      "summary": [
+        "Says holding a key to summon it from any app and having it understand the screen saves explaining context, and that agents running in the background save real time; wants a mobile app.",
+        "어느 앱에서든 키를 눌러 부르면 화면 맥락을 알아서 파악해 설명할 필요가 없고, 백그라운드 에이전트가 시간을 아껴준다고 평가. 모바일 앱이 있으면 좋겠다고 덧붙임."
+      ]
+    }
+  ]
+}
