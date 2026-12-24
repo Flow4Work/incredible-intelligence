@@ -912,81 +912,6 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "tp-lindy-no-working-cancel",
-      "companyId": "lindy",
-      "company": "Lindy",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-06-30",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "No working cancel option",
-      "titleI18n": [
-        "No working cancel option",
-        "작동하는 해지 기능이 없습니다"
-      ],
-      "summary": [
-        "Says there was no cancel button in the billing settings and the reviewer kept being charged.",
-        "결제 설정에 해지 버튼이 없어 계속 요금이 빠져나갔다고 주장."
-      ],
-      "text": "Says there was no cancel button in the billing settings and the reviewer kept being charged.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/6a43dc2253cf1ce109315856",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a43dc2253cf1ce109315856",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-lindy-made-inbox-messier",
-      "companyId": "lindy",
-      "company": "Lindy",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-05-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Absolutely useless",
-      "titleI18n": [
-        "Absolutely useless",
-        "완전히 쓸모없습니다"
-      ],
-      "summary": [
-        "Says Lindy made the reviewer's inbox messier, sent reminders about low-priority tasks but missed urgent ones, and frequently made mistakes.",
-        "받은편지함을 더 엉망으로 만들었고, 중요도 낮은 일만 알리고 급한 일은 놓쳤으며 실수가 잦았다고 비판."
-      ],
-      "text": "Says Lindy made the reviewer's inbox messier, sent reminders about low-priority tasks but missed urgent ones, and frequently made mistakes.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/6a13aa33a9f56c7f7368ae6c",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a13aa33a9f56c7f7368ae6c",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-lindy-not-worth-the-hype",
-      "companyId": "lindy",
-      "company": "Lindy",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-09-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Not able to handle complexity, not worth the hype",
-      "titleI18n": [
-        "Not able to handle complexity, not worth the hype",
-        "복잡한 일은 못 하고, 화제성에 못 미칩니다"
-      ],
-      "summary": [
-        "Says the credits promised were fewer than received, simple automations break, and two support emails went unanswered.",
-        "약속한 크레딧보다 적게 받았고 단순한 자동화도 자꾸 깨지며, 고객센터에 두 번 메일을 보냈지만 답이 없었다고 주장."
-      ],
-      "text": "Says the credits promised were fewer than received, simple automations break, and two support emails went unanswered.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/68d49b0f55bb1515f14aa0ed",
-      "listingUrl": "https://www.trustpilot.com/reviews/68d49b0f55bb1515f14aa0ed",
-      "collectedAt": "2026-12-22"
-    },
-    {
       "id": "tp-copilot-completely-unreliable",
       "companyId": "copilot",
       "company": "Microsoft Copilot",
@@ -1355,7 +1280,7 @@
       "chatgpt": 5,
       "claude": 5,
       "manus": 5,
-      "lindy": 5,
+      "lindy": 2,
       "copilot": 5,
       "zapier": 5
     }
